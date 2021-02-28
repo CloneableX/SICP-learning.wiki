@@ -1,1 +1,1 @@
-Welcome to the SCIP-learning wiki!
+Welcome to the SICP-learning wiki!
